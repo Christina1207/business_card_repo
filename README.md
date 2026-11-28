@@ -4,6 +4,19 @@ A personalized business card created using LaTeX as part of the **Refresher in C
 
 (Credits to https://github.com/jilljenn/business-card)
 
+- How much for 250 business cards?
+- $69.
+- If I provide a PDF and just ask you to print and cut, can you do it for today?
+- Yes.
+- How much?
+- $39. Do you have the file?
+- Yes.
+
+It was a lie. I opened a new LaTeX document and typed this thing, thanks to Stack Overflow.
+
+![Some business card in LaTeX](card.png)
+
+
 ## Requirements
 
 - XeLaTeX

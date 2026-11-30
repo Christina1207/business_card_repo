@@ -307,3 +307,6 @@ TSWLatexianTemp*
 
 # glossaries
 *.glstex
+
+#ignoring the card.pdf file
+/card.pdf
